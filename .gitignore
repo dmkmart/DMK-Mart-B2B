@@ -1,0 +1,93 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+!.env.example
+
+# vercel
+.vercel
+
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+local-*
+.claude
+.z-ai-config
+*.log
+dev.log
+dev.out.log
+# (removed bare `test` — it swallowed src/app/api/admin/erp-direct/test/)
+prompt
+
+server.log
+# Skills directory
+/skills/
+# scripts containing raw credentials — kept local only, never push
+scripts/explore_cloudinary.py
+scripts/explore_neon.py
+scripts/explore_neon_deep.py
+scripts/pull_neon.py
+scripts/upload_brand_logos.py
+scripts/upload_missing_logos.py
+worklog.md
+.golive-token
+tool-results/
+/upload/
+
+# local database file (contains real data — NEVER commit)
+/db/*.db
+# generated production SQL (contains customer data — NEVER commit)
+/download/dmkmart-production-reset.sql
+/public/dmkmart-production-reset.sql
+
+# local dev databases + scratch artifacts — never commit
+db/custom.db
+/db/*.db
+/download/
+.neon
+scripts/env.local.known
+
+# secrets & credential material — local only, never push
+.cron-secret
+.golive-token
+scripts/erp-creds.local.json
+scripts/customer-master-rows.json
+deploy/hostinger/.env
+download/hostinger-deploy/
+
+# Android release signing material — local only (CI falls back to debug keystore)
+mobile/android/keystore.properties
+mobile/android/app/*.keystore
+mobile/android/app/*.jks
+mobile/android/app/*.keystore_*

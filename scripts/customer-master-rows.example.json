@@ -1,0 +1,19 @@
+{
+  "_comment": "TEMPLATE — copy to scripts/customer-master-rows.json (gitignored) and fill with the real test-customer rows used by the verify-* scripts. Structure: one object per test customer. NEVER commit the real file: it stores plaintext passwords of production test accounts.",
+  "_used_by": [
+    "scripts/verify-all-pages.mjs",
+    "scripts/verify-location-wise-catalog.mjs",
+    "scripts/verify-customer-wide-pricing.mjs",
+    "scripts/detect-prod-secrets.mjs",
+    "scripts/verify-cookie-fallback.py"
+  ],
+  "rows": [
+    {
+      "Mobile Phone": "9000000000",
+      "Name": "Verify Buyer",
+      "City": "SUPA",
+      "Tier": "tier4",
+      "Store Plain Password": "REPLACE_ME"
+    }
+  ]
+}
